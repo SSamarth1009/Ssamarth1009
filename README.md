@@ -1,16 +1,43 @@
-## Hi there 👋
+## Hi 👋 I'm Samarth Yadav
 
-<!--
-**SSamarth1009/Ssamarth1009** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 AI Engineer | Building Agentic AI Systems
+🧠 Generative AI • RAG • LangGraph • FastAPI • Python
 
-Here are some ideas to get you started:
+I'm passionate about building AI applications that solve real-world problems.
+Currently working on production-grade RAG systems, multi-agent workflows, and LLM evaluation frameworks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⚡ Current Focus
+
+- 🤖 Agentic AI
+- 🧩 LangGraph
+- 📚 Retrieval-Augmented Generation (RAG)
+- 🔍 LLM Evals
+- ⚡ FastAPI
+- ☁️ Azure OpenAI
+
+---
+
+## 🛠 Tech Stack
+
+Python • LangChain • LangGraph
+FastAPI • MongoDB • PostgreSQL
+Azure OpenAI • Docker • Git
+
+---
+
+## 🌱 Currently Learning
+
+- MCP
+- AI Agents
+- Forward Deployed Engineering
+- Production AI Systems
+
+---
+
+## 📫 Let's Connect
+
+LinkedIn
+Portfolio
+Email
