@@ -2,7 +2,7 @@
 
 🤖 AI Engineer | Building Agentic AI Systems & LLM Applications
 
-🚀 Passionate about RAG • AI Agents • Multi-Agent Systems • GenAI • Python
+🚀 Passionate about AI Agents • RAG • Multi-Agent Systems that think, reason and act.
 
 💡 Currently building production-ready AI applications, intelligent retrieval systems, and developer tools while exploring the path to becoming a Forward Deployed Engineer.
 
